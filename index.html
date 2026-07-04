@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Cửa Hàng Mini</title>
+
+    <!-- Gọi file CSS ở đây (Bên trong thẻ <head>) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📦 Quản Lý Sản Phẩm</h2>
+
+    <div class="search-box">
+        <input type="text" id="timKiem" placeholder="🔍 Nhập tên sản phẩm cần tìm..." onkeyup="timKiemSanPham()">
+    </div>
+
+    <form id="formSanPham">
+        <input type="text" id="tenSP" placeholder="Tên sản phẩm" required>
+        <input type="text" id="giaSP" placeholder="Giá tiền" required>
+        <input type="text" id="slSP" placeholder="Số lượng" required>
+        <button type="submit">Thêm</button>
+    </form>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Tên sản phẩm</th>
+            <th>Giá (VND)</th>
+            <th>Số lượng</th>
+            <th>Hành động</th>
+        </tr>
+        </thead>
+        <tbody id="danhSach">
+        <!-- Dữ liệu JS sẽ được chèn vào đây -->
+        </tbody>
+    </table>
+</div>
+
+<!-- Gọi file JS ở đây (Sát trên thẻ </body>) -->
+<script src="index.js"></script>
+
+</body>
+</html>
